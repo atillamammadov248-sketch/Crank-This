@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"update_audio_volume",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"update_audio_volume",
+  "parent":{
+    "name":"MainMenuScripts",
+    "path":"folders/MainMenu/MainMenuScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

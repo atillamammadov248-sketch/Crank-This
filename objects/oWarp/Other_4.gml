@@ -1,0 +1,11 @@
+if (room == Room1)  { did_it = false; }
+if (room == Room2)  { did_it = false; }
+if (room == Room3)  { did_it = false; }
+if (room == Room4)  { did_it = false; }
+if (room == Room5)  { did_it = false; }
+if (room == Room6)  { did_it = false; }
+if (room == Room7)  { did_it = false; }
+if (room == Room8)  { did_it = false; }
+if (room == Room9)  { did_it = false; }
+if (room == Room10) { did_it = false; }
+if (room == Room11) { did_it = false; }

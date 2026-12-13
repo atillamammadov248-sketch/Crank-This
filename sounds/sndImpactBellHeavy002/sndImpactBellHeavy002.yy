@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sndImpactBellHeavy002",
+  "audioGroupId":{
+    "name":"audiogroup_sfx",
+    "path":"audiogroups/audiogroup_sfx",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.6972789,
+  "exportDir":"",
+  "name":"sndImpactBellHeavy002",
+  "parent":{
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sndImpactBellHeavy002.ogg",
+  "volume":1.0,
+}

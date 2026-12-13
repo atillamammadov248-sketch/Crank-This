@@ -1,0 +1,1 @@
+wind_force = 6;

@@ -14,16 +14,16 @@ else
 
 	if (_blend > 0.5) 
 	{
-		sprite_index = MainMenuCursorSprite;
+		sprite_index   = MainMenuCursorSprite;
 		var _big_scale = lerp(0.5, 1.0, (_blend - 0.5) * 2);
-		image_xscale = lerp(image_xscale, _big_scale, 0.2);
-		image_yscale = lerp(image_yscale, _big_scale, 0.2);
+		image_xscale   = lerp(image_xscale, _big_scale, 0.2);
+		image_yscale   = lerp(image_yscale, _big_scale, 0.2);
 	} 
 	else 
 	{
-		sprite_index = MouseNorm_1_2;
+		sprite_index	 = MouseNorm_1_2;
 		var _small_scale = lerp(1.0, 1.8, _blend * 2);
-		image_xscale = lerp(image_xscale, _small_scale, 0.2);
-		image_yscale = lerp(image_yscale, _small_scale, 0.2);
+		image_xscale	 = lerp(image_xscale, _small_scale, 0.2);
+		image_yscale	 = lerp(image_yscale, _small_scale, 0.2);
 	}
 }

@@ -13,8 +13,8 @@
   "name":"oRedMissile",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Obstacles/Objects.yy",
+    "name":"Red",
+    "path":"folders/Obstacles/Objects/Red.yy",
   },
   "parentObjectId":null,
   "persistent":false,

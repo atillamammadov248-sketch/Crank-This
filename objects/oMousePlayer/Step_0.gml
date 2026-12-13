@@ -1,18 +1,20 @@
 switch (state)
 {
 	case "alive":
+		var _sens = variable_global_exists("sensitivity") ? lerp(0.5, 3.0, global.sensitivity) : 1.75;
+		
 		var _dx = 0;
 		var _dy = 0;
 		
 		if (window_mouse_get_locked()) 
 		{
-			_dx = window_mouse_get_delta_x() * mouse_sens;
-			_dy = window_mouse_get_delta_y() * mouse_sens;
+			_dx = window_mouse_get_delta_x() * _sens;
+			_dy = window_mouse_get_delta_y() * _sens;
 		}
 		else
 		{
-			_dx = mouse_x - prev_mouse_x;
-			_dy = mouse_y - prev_mouse_y;
+			_dx = (mouse_x - prev_mouse_x) * _sens;
+			_dy = (mouse_y - prev_mouse_y) * _sens;
 		}
 		
 		prev_mouse_x = mouse_x;
@@ -46,18 +48,22 @@ switch (state)
 		
 		var _knife   = place_meeting(x, y, oKnife);
 		var _missile = instance_place(x, y, oMissile);
+		var _redKnife   = place_meeting(x, y, oRedKnife);
+		var _redMissile = instance_place(x, y, oRedMissile);
 		
-		if (_knife || _missile != noone) 
+		if (_knife || _missile != noone || _redKnife || _redMissile != noone) 
 		{
-			if (_knife) 
-			{
-				audio_play_sound(snd_knife_hit, 10, false);
-			}
-			
+			if (_knife)  { audio_play_sound(snd_knife_hit, 10, false); }
 			if (_missile != noone) 
 			{
 				instance_create_depth(_missile.x, _missile.y, depth - 1, oExplosion);
 				instance_destroy(_missile);
+			}
+			if (_redKnife)  { audio_play_sound(snd_knife_hit, 10, false); }
+			if (_redMissile != noone) 
+			{
+				instance_create_depth(_redMissile.x, _redMissile.y, depth - 1, oExplosion);
+				instance_destroy(_redMissile);
 			}
 			
 			state = "falling";

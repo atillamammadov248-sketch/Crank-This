@@ -9,8 +9,8 @@
   "name":"oMissileSpawner",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Obstacles/Objects.yy",
+    "name":"Normal",
+    "path":"folders/Obstacles/Objects/Normal.yy",
   },
   "parentObjectId":null,
   "persistent":false,

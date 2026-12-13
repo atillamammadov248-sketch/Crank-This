@@ -1,8 +1,8 @@
-if (instance_exists(oMousePlayer)) 
+if (instance_exists(oMousePlayer))
 {
 	var _dist = point_distance(x, y, mouse_x, mouse_y);
 	
-	if (place_meeting(x, y, oMousePlayer) && mouse_check_button(mb_left) && _dist > deadzone) 
+	if (place_meeting(x, y, oMousePlayer) && mouse_check_button(mb_left) && _dist > deadzone && oMousePlayer.dead != true) 
 	{
 		var _target_dir = point_direction(x, y, oMousePlayer.x, oMousePlayer.y);
 		diff			= angle_difference(_target_dir, target_dir);

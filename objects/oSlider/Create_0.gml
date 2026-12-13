@@ -9,3 +9,6 @@ x			 = base_x + 500;
 slide_speed	 = 0.15;
 
 dragging	 = false;
+
+min_sens = 0.5;
+max_sens = 3.0;

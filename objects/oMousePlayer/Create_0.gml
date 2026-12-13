@@ -19,8 +19,6 @@ vy = 0;
 restart_timer = 120;
 dead		  = false;
 
-mouse_sens    = 1.6; 
-
 fire_frame = 0;
 
 window_mouse_set(x, y);
